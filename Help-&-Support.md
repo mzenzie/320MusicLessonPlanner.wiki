@@ -7,7 +7,8 @@
 **For Developers and Admin**
 
 - detailed download and install instructions _(to come)_
-- updating the software _(to come)_
+- updating _(to come)_
+- expanding _(to come)_
 
 More helpful stuff to come.
 
