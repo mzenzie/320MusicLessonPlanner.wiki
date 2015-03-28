@@ -1,5 +1,5 @@
 ## Detailed instructions for managing student accounts.
-These instructions assume that the user has already created an MLP account. If you are unsure of how to do this or need additional help, instructions for this can be found [here](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Create-a-new-teacher-account).
+These instructions assume that the user has already created an MLP account. If you are unsure of how to do this or need additional help, instructions can be found [here](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Create-a-new-teacher-account).
 
 All of these instructions begin from the main dashboard view of your account. To get to this view, select *Main page* or the music note symbol from the tab of available pages along the left side of your screen. If this tab is not visible, you can expand it using the small green square at the top left of the window.
 
