@@ -5,7 +5,7 @@ All of these instructions begin from the main dashboard view of your account. To
 
 ### Add a new student
 
-1. Click the green *Add new student* button. 
+1. Click the green *Add new student* button. If this button is not immediately visible, you may need to scroll down past the *Today* section and to the bottom of the *Students* section.
 
 2. This will create a pop-out window where you can enter the new student's basic information. 
 
