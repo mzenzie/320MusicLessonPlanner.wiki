@@ -11,6 +11,6 @@ These steps will walk you through downloading and deploying the software. It ass
 
 2. Once you have downloaded the code, navigate to the directory containing the code and follow the installation instructions. A basic form of these instructions can be found in the [README.md](https://github.com/mzenzie/320MusicLessonPlanner/blob/master/README.md) file. More detailed instructions are available [here]().
 
-3. In order to use the python update tool, you will need to install pip (using your distro-specific package manager) and python-dev (also called python-devel in some distros).
+3. In order to use the python update tool, you will need to [install pip](https://pip.pypa.io/en/latest/installing.html) (using your distro-specific package manager) and python-dev (also called python-devel in some distros).
 
 4. After installing pip, install twisted with the command "sudo pip install twisted". This will install the prerequisites for twisted, along with twisted itself.
