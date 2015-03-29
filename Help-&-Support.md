@@ -1,8 +1,8 @@
 **For Users**
 
 - [creating a new account](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Create-a-new-account)
-- adding/managing student accounts _(to come)_
-- adding/modifying lesson notes
+- [adding/managing student accounts](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Managing-student-accounts)
+- adding/modifying lesson notes _(to come)_
 
 **For Developers and Admin**
 
