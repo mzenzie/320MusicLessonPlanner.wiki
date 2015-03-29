@@ -6,6 +6,7 @@
 
 **For Developers and Admin**
 
+- [detailed deployment instructions](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Detailed-deployment-instructions)
 - detailed download and install instructions _(to come)_
 - updating _(to come)_
 - expanding _(to come)_
