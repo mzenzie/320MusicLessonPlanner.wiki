@@ -6,7 +6,8 @@
 
 **For Developers and Admin**
 
-- [deployment instructions](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Deployment-instructions)
+- [deployment](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Deployment-instructions)
+- [testing](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Testing)
 - detailed download and install instructions _(to come)_
 - updating _(to come)_
 - expanding _(to come)_
