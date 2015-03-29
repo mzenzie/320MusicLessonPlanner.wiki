@@ -7,9 +7,9 @@ All of these instructions begin from the main dashboard view of your account. To
 
 1. Click the green *Add new student* button. If this button is not immediately visible, you may need to scroll down past the *Today* section and to the bottom of the *Students* section.
 
-2. This will create a pop-out window where you can enter the new student's basic information. 
+2. This will open a page where you can enter the new student's basic information. 
 
-3. Once you have entered all of this information correctly, select *Save Changes* to create the new student account. If any of your input is not the correct format an error will pop up to notify you. If you decide to cancel the new student account creation, select *close* and the pop-up window will exit without storing any information.
+3. Once you have entered all of this information correctly, select *Save Changes* to create the new student account. If any of your input is not the correct format an error will appear to notify you. If you decide to cancel the new student account creation, select *Cancel* and you will be returned to the dashboard.
 
 4. After saving the new student record, you will be brought to your updated dashboard. Here you can see the name and instrument of your new student in your list of students. If they have a lesson scheduled for today, you will also see their name and time under the *Today* section of your dashboard.
 
