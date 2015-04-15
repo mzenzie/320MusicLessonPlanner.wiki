@@ -44,3 +44,28 @@ $ mocha test/test-integration 'page exists'
 ```
 
 For more mocha commands see [mochajs.org](http://mochajs.org/).
+
+For protractor integration tests, which test the entire app with local server. Run all the following commands from the program root directory:
+
+
+Download the webdriver manager
+```
+$ webdriver-manager update
+```
+Start the app
+```
+$ node app
+```
+Also download any browsers you want to test (Chrome, Firefox), and then start the Selenium server
+```
+$ webdriver-manager start
+```
+Run the tests with
+```
+$ protractor test/Protractor_Tests/protractor.conf
+```
+If you wish to step through the integration test, run
+```
+$ protractor debug test/Protractor_Tests/protractor.conf
+```
+And enter 'c' repeatedly to jump between my break statements. 
