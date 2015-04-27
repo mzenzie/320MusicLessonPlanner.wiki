@@ -1,11 +1,11 @@
 ## Detailed instructions for managing student accounts.
 These instructions assume that the user has already created an MLP account. If you are unsure of how to do this or need additional help, instructions can be found [here](https://github.com/mzenzie/320MusicLessonPlanner/wiki/Create-a-new-teacher-account).
 
-All of these instructions begin from the main dashboard view of your account. To get to this view, select *Main page* or the music note symbol from the tab of available pages along the left side of your screen. If this tab is not visible, you can expand it using the small green square at the top left of the window.
+All of these instructions begin from the main dashboard view of your account. To get to this view, select *Main page* or the music note symbol from the tab of available pages along the left side of your screen. If this tab is not visible, you can expand it using the small square at the top left of the window.
 
 ### Add a new student
 
-1. Click the green *Add new student* button. If this button is not immediately visible, you may need to scroll down past the *Today* section and to the bottom of the *Students* section.
+1. Click the *Add new student* button. If this button is not immediately visible, you may need to scroll down past the *Today* section and to the bottom of the *Students* section.
 
 2. This will open a page where you can enter the new student's basic information. 
 
@@ -15,7 +15,7 @@ All of these instructions begin from the main dashboard view of your account. To
 
 ### Edit a student record
 
-1. Click the blue *Edit student* button.
+1. Click the *Edit student* button.
 
 2. This will open a page where you can modify the student's information or update their lesson notes. 
 
@@ -31,7 +31,7 @@ All of these instructions begin from the main dashboard view of your account. To
    
    If the student does not have a lesson today, their name will be in the *Students* section of your main dashboard. If this section is not immediately visible, you may need to scroll down past *Today*.
 
-2. Once you have located the student account you wish to view, select the blue *view* button in the row of the student you wish to view.
+2. Once you have located the student account you wish to view, select anywhere in the row of the student you wish to view.
 
 3. This will direct you to the *Student Records* page where you can see more detailed information about the student account which you selected.
 
@@ -43,7 +43,7 @@ All of these instructions begin from the main dashboard view of your account. To
 
 2. Locate the student who's account you wish to delete. If the list of current students is not visible you may need to scroll down to see it.
 
-3. Select the red *Delete* button on the right side of the row correlating to the student who's account you wish to delete. This will permanently delete that student's account.
+3. Select the student to get to the detailed student view. Here you can select the *Delete student* button. This will open a window prompting you to confirm that you are sure you want to permanently delete that student's account. Select *Confirm delete* to delete the student record or *Cancel* to return to the detailed student view.
 
 ### Reschedule a lesson
 
