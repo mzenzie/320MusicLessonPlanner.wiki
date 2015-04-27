@@ -1,6 +1,6 @@
 ## These instructions are for users, primarily teachers, who are having difficulty getting their account set up.
 
-1. Navigate to the MusicLessonPlanner home page by either clicking [here](320mlp.zenzie.net) or typing the following URL into a new browser tab: 320mlp.zenzie.net
+1. Navigate to the MusicLessonPlanner home page by either clicking [here](mlp.zenzie.net) or typing the following URL into a new browser tab: mlp.zenzie.net
 
 2. Following the URL will take you to the login page. From here, select the option to *Create an account* (located beneath the *Login* button).
 
