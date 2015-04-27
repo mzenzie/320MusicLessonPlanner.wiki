@@ -13,6 +13,16 @@ All of these instructions begin from the main dashboard view of your account. To
 
 4. After saving the new student record, you will be brought to your updated dashboard. Here you can see the name and instrument of your new student in your list of students. If they have a lesson scheduled for today, you will also see their name and time under the *Today* section of your dashboard.
 
+### Edit a student record
+
+1. Click the blue *Edit student* button.
+
+2. This will open a page where you can modify the student's information or update their lesson notes. 
+
+3. Once you have entered all of this information correctly, select *Save Changes* to record your edits. If any of your input is not the correct format an error will appear to notify you. If you decide to cancel your edits, select *Cancel* and you will be returned to the dashboard.
+
+4. After editing the student record, you will be brought to your dashboard. 
+
 ### View a student account
 
 1. Locate the student account you wish to view.
