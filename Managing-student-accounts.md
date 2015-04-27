@@ -44,3 +44,19 @@ All of these instructions begin from the main dashboard view of your account. To
 2. Locate the student who's account you wish to delete. If the list of current students is not visible you may need to scroll down to see it.
 
 3. Select the red *Delete* button on the right side of the row correlating to the student who's account you wish to delete. This will permanently delete that student's account.
+
+### Reschedule a lesson
+
+1. Lessons can be rescheduled by selecting a lesson from the detailed student view or "Today's lessons" on the main dashboard.
+
+2. After you have selected the lesson which you wish to reschedule and opened the corresponding page, select the "Reschedule Lesson" button. A page will open prompting you to select a new date and time for the rescheduled lesson.
+
+3. Once you have picked the new date and time for this lesson, select "Save Changes." Otherwise, if you do not wish to reschedule the lesson, select "Cancel."
+
+### Create Lesson Notes
+
+1. Notes for each individual lesson can be updated by selecting the lesson from the list of lessons in the detailed student view or from today's lessons if it appears there.
+
+2. Select the blue "Edit Lesson Notes" button to modify the notes for this lesson.
+
+3. You will be taken to a page where you can enter the notes and select "Save changes" to save these notes or "Cancel" to be returned to the lesson view without saving the notes.
