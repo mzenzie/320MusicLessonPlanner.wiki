@@ -1,23 +1,6 @@
 ## Detailed testing instructions  
 
 These steps will walk you through running and modifying the tests within 320MLP. It assumes that you have already successfully downloaded and installed the source code. If you need help doing this, instructions can be found in the [README.md](https://github.com/mzenzie/320MusicLessonPlanner/blob/master/README.md).
-
-###Setup/Install dependencies
-If this is your first time running any tests, you will need to install the necessary dependencies.
-
-This can be done in one step by running the dependency script
-   
-```
-$ ./install_test_dependencies
-```
-It may be necessary to give your computer permission to run the file
-```
-$ chmod +x install_test_dependencies
-```  
-If running the file produces errors, try re-running it with admin privileges
-```
-$ sudo ./install_test_dependencies
-```
   
 ###Running tests
 
@@ -62,10 +45,10 @@ $ webdriver-manager start
 ```
 Run the tests with
 ```
-$ protractor test/Protractor_Tests/protractor.conf
+$ protractor test/Protractor_Tests/Protractor.conf
 ```
 If you wish to step through the integration test, run
 ```
-$ protractor debug test/Protractor_Tests/protractor.conf
+$ protractor debug test/Protractor_Tests/Protractor.conf
 ```
 And enter 'c' repeatedly to jump between my break statements. 
